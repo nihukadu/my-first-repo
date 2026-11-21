@@ -20,7 +20,7 @@ Note:
     - Use binary search.
 */  
 
-`
+
 #include<stdio.h>
 
 int first_occurrence(int arr[], int n, int key);
